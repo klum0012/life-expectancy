@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_ca_black_women_le",
+  "source_file": "code/01_Analyze-life-expectancy.sas",
+  "source_blob_sha": "84ae0d599f93544d408eb62e5d9aa9add9247077",
+  "source_commit": "d085846deadc863bc2da76f677c9f16a58a37c01",
+  "notes": "PROC IMPORT + PROC REG (with ODS fit-plot graphics) on the CA/black/Female life-expectancy-by-year series. The author's PROC IMPORT (which reads a hardcoded 'YourFilePathHere\\...\\Life-expectancy-by-state-long.csv') was replaced with an inline DATA step over DATALINES, since the Jenner runner submits script text only (no sibling data files); the 29 rows are drawn straight from the repo's own data/Life-expectancy-by-state-long.csv (every other year of the exact CA/black/Female series the script filters on, plus a few TX/NY rows for realism). Both PROC REG steps, the WHERE filter, and the ODS fit-plot graphics block are byte-identical to the author's script; only the DATAFILE path and gpath= were touched."
+}
